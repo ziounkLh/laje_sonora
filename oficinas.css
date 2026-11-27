@@ -198,6 +198,7 @@ h1, h2, h3 {
 } 
 
 .rodape h4 {
+    font-family: var(--fonte-cartaz);
     font-size: 28px;
     color: var(--fita);
     margin-bottom: 12px;
